@@ -1,0 +1,11 @@
+.venv/
+.venv-thesis/
+__pycache__/
+*.py[cod]
+*.lic
+*.log
+.env
+.env.*
+result/
+dynamic_results/
+robustness_table_*.png
